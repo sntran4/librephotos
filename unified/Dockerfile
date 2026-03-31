@@ -43,7 +43,5 @@ RUN mkdir -p /code/static
 COPY production_noproxy.py /code/
 COPY entrypoint.sh /entrypoint.sh
 
-EXPOSE 8001
-
 RUN chmod +x /entrypoint.sh
 CMD ["/entrypoint.sh"] 
